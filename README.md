@@ -24,7 +24,7 @@ Mọi dữ liệu nằm trên máy bạn (`chrome.storage` và IndexedDB). Khôn
 
 ## Cài đặt (1 phút)
 
-1. Tải mã nguồn: bấm **Code → Download ZIP** (hoặc tải file `ep-hoc-v6.zip` ở mục Releases), rồi giải nén.
+1. Tải mã nguồn: bấm **Code → Download ZIP**, rồi giải nén.
 2. Mở `chrome://extensions` (Edge: `edge://extensions`), bật **Developer mode**.
 3. Bấm **Load unpacked**, chọn thư mục vừa giải nén (thư mục có file `manifest.json`).
 4. Bấm icon tia chớp trên thanh công cụ → **Bắt đầu thiết lập** (3 phút).
