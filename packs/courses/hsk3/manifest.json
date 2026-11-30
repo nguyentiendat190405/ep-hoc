@@ -1,0 +1,73 @@
+{
+  "id": "hsk3",
+  "title": "HSK 3.0 cấp 1–9",
+  "schemaVersion": "1.0.0",
+  "version": "3.0.0",
+  "standardId": "hsk",
+  "standardVersion": "exam-syllabus-2025-11",
+  "coverage": "Một lát cắt năng lực cho từng cấp và hai bài nhập môn ở cấp 1. Nhãn cấp phục vụ lộ trình nội bộ. Có thêm tuyến nâng cao, tham chiếu chuẩn và bài kiểm tra theo kỹ năng. Xem advancedPath. V3 bổ sung chặng nhập môn và lộ trình giáo trình kế tiếp.",
+  "languageOfInstruction": "vi",
+  "examScoreConversion": null,
+  "advancedExam": {
+    "examBand": "7-9",
+    "possibleOfficialLevels": [
+      7,
+      8,
+      9
+    ],
+    "questionCount": 91,
+    "scoring": "official_irt_only"
+  },
+  "files": {
+    "objectives": "objectives.jsonl",
+    "lessons": "lessons.jsonl",
+    "items": "items.jsonl",
+    "rubrics": "rubrics.jsonl",
+    "assessments": "assessments.jsonl",
+    "sources": "sources.jsonl"
+  },
+  "counts": {
+    "objectives": 31,
+    "lessons": 31,
+    "items": 62,
+    "rubrics": 14,
+    "assessments": 23,
+    "sources": 16
+  },
+  "advancedPath": {
+    "target": {
+      "type": "official_level",
+      "desiredLevels": [
+        8,
+        9
+      ],
+      "examBand": "7-9"
+    },
+    "evidenceTrack": [
+      "correct_exam_edition",
+      "all_five_skills",
+      "official_irt_rating"
+    ],
+    "assessmentIds": [
+      "hsk3.advanced-reading.assessment",
+      "hsk3.advanced-listening.assessment",
+      "hsk3.advanced-writing.assessment",
+      "hsk3.advanced-translation.assessment",
+      "hsk3.advanced-speaking.assessment"
+    ],
+    "coverage": "partial",
+    "localCertification": false,
+    "practiceEvidencePolicy": {
+      "requireUnseenCheck": true,
+      "trackTimeOnTask": true,
+      "retainComponentResults": true,
+      "allowScaledScoreFromThisPack": false
+    }
+  },
+  "curriculum": {
+    "path": "curriculum.jsonl",
+    "count": 9,
+    "startStageId": "hsk3.course-l1",
+    "usesExternalSources": true
+  }
+}

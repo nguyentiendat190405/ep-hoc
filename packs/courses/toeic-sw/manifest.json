@@ -1,0 +1,202 @@
+{
+  "id": "toeic-sw",
+  "title": "TOEIC Speaking & Writing",
+  "schemaVersion": "1.0.0",
+  "version": "3.0.0",
+  "standardId": "toeic-sw",
+  "standardVersion": "computer-delivered",
+  "coverage": "Tất cả nhóm dạng bài; hai bài kiểm tra ngắn và một bộ mô phỏng Speaking 11 câu, Writing 8 câu. Có thêm tuyến nâng cao, tham chiếu chuẩn và bài kiểm tra theo kỹ năng. Xem advancedPath. V3 bổ sung chặng nhập môn và lộ trình giáo trình kế tiếp.",
+  "languageOfInstruction": "vi",
+  "examScoreConversion": null,
+  "examTargets": {
+    "speaking": {
+      "min": 0,
+      "max": 200,
+      "questionCount": 11
+    },
+    "writing": {
+      "min": 0,
+      "max": 200,
+      "questionCount": 8
+    },
+    "personalCombinedTarget": 200
+  },
+  "studyPlan": [
+    {
+      "day": 1,
+      "lessonIds": [
+        "toeic-sw.respond-short.lesson",
+        "toeic-sw.email.lesson"
+      ],
+      "reviewObjectiveIds": []
+    },
+    {
+      "day": 2,
+      "lessonIds": [
+        "toeic-sw.read.lesson"
+      ],
+      "reviewObjectiveIds": [
+        "toeic-sw.email"
+      ]
+    },
+    {
+      "day": 3,
+      "lessonIds": [
+        "toeic-sw.photo-sentence.lesson"
+      ],
+      "reviewObjectiveIds": [
+        "toeic-sw.respond-short"
+      ]
+    },
+    {
+      "day": 4,
+      "lessonIds": [
+        "toeic-sw.describe.lesson"
+      ],
+      "reviewObjectiveIds": [
+        "toeic-sw.read"
+      ]
+    },
+    {
+      "day": 5,
+      "lessonIds": [
+        "toeic-sw.schedule-short.lesson"
+      ],
+      "reviewObjectiveIds": [
+        "toeic-sw.photo-sentence"
+      ]
+    },
+    {
+      "day": 6,
+      "lessonIds": [
+        "toeic-sw.respond-long.lesson"
+      ],
+      "reviewObjectiveIds": [
+        "toeic-sw.describe"
+      ]
+    },
+    {
+      "day": 7,
+      "lessonIds": [],
+      "reviewObjectiveIds": [
+        "toeic-sw.email",
+        "toeic-sw.describe",
+        "toeic-sw.schedule-short"
+      ]
+    },
+    {
+      "day": 8,
+      "lessonIds": [
+        "toeic-sw.schedule-long.lesson"
+      ],
+      "reviewObjectiveIds": [
+        "toeic-sw.respond-long"
+      ]
+    },
+    {
+      "day": 9,
+      "lessonIds": [
+        "toeic-sw.opinion.lesson"
+      ],
+      "reviewObjectiveIds": [
+        "toeic-sw.schedule-short"
+      ]
+    },
+    {
+      "day": 10,
+      "lessonIds": [
+        "toeic-sw.essay.lesson"
+      ],
+      "reviewObjectiveIds": [
+        "toeic-sw.opinion"
+      ]
+    },
+    {
+      "day": 11,
+      "lessonIds": [],
+      "reviewObjectiveIds": [
+        "toeic-sw.email",
+        "toeic-sw.essay"
+      ]
+    },
+    {
+      "day": 12,
+      "lessonIds": [],
+      "reviewObjectiveIds": [
+        "toeic-sw.read",
+        "toeic-sw.schedule-long"
+      ]
+    },
+    {
+      "day": 13,
+      "lessonIds": [],
+      "reviewObjectiveIds": [
+        "toeic-sw.opinion",
+        "toeic-sw.describe"
+      ],
+      "assessmentIds": [
+        "toeic-sw.mock-a-speaking"
+      ]
+    },
+    {
+      "day": 14,
+      "lessonIds": [],
+      "reviewObjectiveIds": [],
+      "assessmentIds": [
+        "toeic-sw.mock-a-writing"
+      ]
+    }
+  ],
+  "files": {
+    "objectives": "objectives.jsonl",
+    "lessons": "lessons.jsonl",
+    "items": "items.jsonl",
+    "rubrics": "rubrics.jsonl",
+    "assessments": "assessments.jsonl",
+    "sources": "sources.jsonl"
+  },
+  "counts": {
+    "objectives": 23,
+    "lessons": 23,
+    "items": 65,
+    "rubrics": 15,
+    "assessments": 9,
+    "sources": 13
+  },
+  "advancedPath": {
+    "target": {
+      "type": "personal_sum_of_separate_scaled_scores",
+      "minimum": 380,
+      "max": 400,
+      "componentMax": 200,
+      "subscores": [
+        "speaking",
+        "writing"
+      ]
+    },
+    "evidenceTrack": [
+      "timed_productive_tasks",
+      "official_rubric",
+      "independent_rater_or_official_result",
+      "independent_unseen_retest"
+    ],
+    "assessmentIds": [
+      "toeic-sw.advanced-speaking.assessment",
+      "toeic-sw.advanced-writing.assessment"
+    ],
+    "coverage": "partial",
+    "localCertification": false,
+    "practiceEvidencePolicy": {
+      "requireUnseenCheck": true,
+      "trackTimeOnTask": true,
+      "retainComponentResults": true,
+      "allowScaledScoreFromThisPack": false
+    }
+  },
+  "curriculum": {
+    "path": "curriculum.jsonl",
+    "count": 5,
+    "startStageId": "toeic-sw.course-start",
+    "usesExternalSources": true
+  }
+}

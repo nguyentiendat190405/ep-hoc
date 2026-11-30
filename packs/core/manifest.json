@@ -1,0 +1,21 @@
+{
+  "packId": "core",
+  "title": "Ép Học · Lõi TOEIC (tự biên soạn)",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "language": "vi",
+  "standardId": "toeic",
+  "standardVersion": "format-2021",
+  "license": "self-authored",
+  "provenance": "ai-draft",
+  "reviewed": false,
+  "description": "Nội dung khởi đầu do AI soạn, bám cấu trúc đề TOEIC. Chưa có chuyên gia rà soát, không phải đề chính thức. Hãy thêm gói có nguồn uy tín để thay thế dần.",
+  "files": [
+    "objectives.jsonl",
+    "lessons.jsonl",
+    "items.jsonl",
+    "rubrics.jsonl",
+    "assessments.jsonl",
+    "sources.jsonl"
+  ]
+}

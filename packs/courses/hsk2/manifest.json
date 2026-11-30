@@ -1,0 +1,57 @@
+{
+  "id": "hsk2",
+  "title": "HSK hệ cũ cấp 1–6",
+  "schemaVersion": "1.0.0",
+  "version": "3.0.0",
+  "standardId": "hsk",
+  "standardVersion": "legacy-six-level",
+  "coverage": "Một lát cắt năng lực cho từng cấp và hai bài nhập môn ở cấp 1. Nhãn cấp phục vụ lộ trình nội bộ. Có thêm tuyến nâng cao, tham chiếu chuẩn và bài kiểm tra theo kỹ năng. Xem advancedPath. V3 bổ sung chặng nhập môn và lộ trình giáo trình kế tiếp.",
+  "languageOfInstruction": "vi",
+  "examScoreConversion": null,
+  "files": {
+    "objectives": "objectives.jsonl",
+    "lessons": "lessons.jsonl",
+    "items": "items.jsonl",
+    "rubrics": "rubrics.jsonl",
+    "assessments": "assessments.jsonl",
+    "sources": "sources.jsonl"
+  },
+  "counts": {
+    "objectives": 24,
+    "lessons": 24,
+    "items": 48,
+    "rubrics": 8,
+    "assessments": 15,
+    "sources": 7
+  },
+  "advancedPath": {
+    "target": {
+      "type": "legacy_exam_level",
+      "level": 6
+    },
+    "evidenceTrack": [
+      "correct_legacy_edition",
+      "complete_listening_reading_summary_form",
+      "official_or_external_evaluation"
+    ],
+    "assessmentIds": [
+      "hsk2.advanced-reading.assessment",
+      "hsk2.advanced-listening.assessment",
+      "hsk2.advanced-writing.assessment"
+    ],
+    "coverage": "partial",
+    "localCertification": false,
+    "practiceEvidencePolicy": {
+      "requireUnseenCheck": true,
+      "trackTimeOnTask": true,
+      "retainComponentResults": true,
+      "allowScaledScoreFromThisPack": false
+    }
+  },
+  "curriculum": {
+    "path": "curriculum.jsonl",
+    "count": 6,
+    "startStageId": "hsk2.course-l1",
+    "usesExternalSources": true
+  }
+}

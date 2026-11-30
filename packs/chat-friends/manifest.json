@@ -1,0 +1,34 @@
+{
+  "id": "chat-friends",
+  "title": "Chat như bạn bè",
+  "schemaVersion": "1.0.0",
+  "version": "1.0.0",
+  "languageOfInstruction": "vi",
+  "publishedOn": "2026-11-30",
+  "reviewStatus": "native_review_pending",
+  "guide": "HUONG_DAN.md",
+  "defaultExplicitLevel": 0,
+  "explicitLevelRange": [
+    0,
+    3
+  ],
+  "files": {
+    "locales": "locales.jsonl",
+    "lexicon": "lexicon.jsonl",
+    "scenarios": "scenarios.jsonl",
+    "comparisons": "comparisons.jsonl",
+    "sources": "sources.jsonl"
+  },
+  "counts": {
+    "locales": 7,
+    "lexicon": 147,
+    "scenarios": 42,
+    "comparisons": 8,
+    "sources": 35
+  },
+  "scope": {
+    "regions": 6,
+    "chatProfiles": 7,
+    "speakingScenarios": 7
+  }
+}

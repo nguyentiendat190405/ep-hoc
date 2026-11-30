@@ -1,0 +1,69 @@
+{
+  "id": "toeic-lr",
+  "title": "TOEIC Listening & Reading",
+  "schemaVersion": "1.0.0",
+  "version": "3.0.0",
+  "standardId": "toeic-lr",
+  "standardVersion": "seven-parts",
+  "coverage": "Bài luyện và bài mới cho Part 1–7. Audio tổng hợp ngoại tuyến. Có thêm tuyến nâng cao, tham chiếu chuẩn và bài kiểm tra theo kỹ năng. Xem advancedPath. V3 bổ sung chặng nhập môn và lộ trình giáo trình kế tiếp.",
+  "languageOfInstruction": "vi",
+  "examScoreConversion": null,
+  "examTargets": {
+    "listening": {
+      "questionCount": 100,
+      "minutes": 45
+    },
+    "reading": {
+      "questionCount": 100,
+      "minutes": 75
+    },
+    "personalCombinedTarget": 800
+  },
+  "files": {
+    "objectives": "objectives.jsonl",
+    "lessons": "lessons.jsonl",
+    "items": "items.jsonl",
+    "rubrics": "rubrics.jsonl",
+    "assessments": "assessments.jsonl",
+    "sources": "sources.jsonl"
+  },
+  "counts": {
+    "objectives": 19,
+    "lessons": 19,
+    "items": 38,
+    "rubrics": 0,
+    "assessments": 6,
+    "sources": 9
+  },
+  "advancedPath": {
+    "target": {
+      "type": "combined_scaled_score",
+      "minimum": 900,
+      "max": 990,
+      "componentMax": 495
+    },
+    "evidenceTrack": [
+      "timed_complete_form",
+      "form_specific_conversion",
+      "independent_unseen_retest"
+    ],
+    "assessmentIds": [
+      "toeic-lr.advanced-listening.assessment",
+      "toeic-lr.advanced-reading.assessment"
+    ],
+    "coverage": "partial",
+    "localCertification": false,
+    "practiceEvidencePolicy": {
+      "requireUnseenCheck": true,
+      "trackTimeOnTask": true,
+      "retainComponentResults": true,
+      "allowScaledScoreFromThisPack": false
+    }
+  },
+  "curriculum": {
+    "path": "curriculum.jsonl",
+    "count": 4,
+    "startStageId": "toeic-lr.course-lr-start",
+    "usesExternalSources": true
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "1.0.0",
+  "packs": [
+    {
+      "id": "toeic-sw",
+      "manifest": "toeic-sw/manifest.json",
+      "counts": {
+        "objectives": 23,
+        "lessons": 23,
+        "items": 65,
+        "rubrics": 15,
+        "assessments": 9,
+        "sources": 13
+      },
+      "curriculum": {
+        "path": "curriculum.jsonl",
+        "count": 5,
+        "startStageId": "toeic-sw.course-start",
+        "usesExternalSources": true
+      }
+    },
+    {
+      "id": "toeic-lr",
+      "manifest": "toeic-lr/manifest.json",
+      "counts": {
+        "objectives": 19,
+        "lessons": 19,
+        "items": 38,
+        "rubrics": 0,
+        "assessments": 6,
+        "sources": 9
+      },
+      "curriculum": {
+        "path": "curriculum.jsonl",
+        "count": 4,
+        "startStageId": "toeic-lr.course-lr-start",
+        "usesExternalSources": true
+      }
+    },
+    {
+      "id": "ielts",
+      "manifest": "ielts/manifest.json",
+      "counts": {
+        "objectives": 24,
+        "lessons": 24,
+        "items": 48,
+        "rubrics": 13,
+        "assessments": 11,
+        "sources": 20
+      },
+      "curriculum": {
+        "path": "curriculum.jsonl",
+        "count": 4,
+        "startStageId": "ielts.course-ielts-foundation",
+        "usesExternalSources": true
+      }
+    },
+    {
+      "id": "hsk2",
+      "manifest": "hsk2/manifest.json",
+      "counts": {
+        "objectives": 24,
+        "lessons": 24,
+        "items": 48,
+        "rubrics": 8,
+        "assessments": 15,
+        "sources": 7
+      },
+      "curriculum": {
+        "path": "curriculum.jsonl",
+        "count": 6,
+        "startStageId": "hsk2.course-l1",
+        "usesExternalSources": true
+      }
+    },
+    {
+      "id": "hsk3",
+      "manifest": "hsk3/manifest.json",
+      "counts": {
+        "objectives": 31,
+        "lessons": 31,
+        "items": 62,
+        "rubrics": 14,
+        "assessments": 23,
+        "sources": 16
+      },
+      "curriculum": {
+        "path": "curriculum.jsonl",
+        "count": 9,
+        "startStageId": "hsk3.course-l1",
+        "usesExternalSources": true
+      }
+    }
+  ]
+}

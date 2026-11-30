@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đang khóa · Ép Học</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body class="blocked-body">
+<main class="blocked">
+  <div class="lock-orb" id="orb"></div>
+  <h1 id="title">Trang này đang bị khóa</h1>
+  <p class="coach-line" id="coach"></p>
+  <p class="contract" id="contract"></p>
+  <div class="row center gap" id="meta"></div>
+  <div class="row center gap">
+    <a class="btn accent big" id="learn" href="app.html#/session">Học ngay</a>
+    <a class="btn big" id="game" href="app.html#/games/reflex10">Làm 1 ván Phản xạ 10s</a>
+  </div>
+  <div class="row center gap small muted">
+    <a class="link" href="app.html#/quick">Phiên nhanh 3 phút</a> · <a class="link" href="app.html#/call">Cuộc gọi / việc thật</a> · <button class="link" id="ticket">Vé khẩn cấp</button> · <button class="link" id="hard">Ngày khó khăn</button>
+  </div>
+  <p class="muted small" id="ifthen"></p>
+  <p class="small hidden" id="fhint"></p>
+  <div id="gate" class="card hidden"></div>
+</main>
+<script type="module" src="js/blocked.js"></script>
+</body>
+</html>

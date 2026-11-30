@@ -1,0 +1,16 @@
+{
+  "packId": "canteen-case",
+  "title": "Phản biện: căng tin trường (mẫu)",
+  "version": "0.1.0",
+  "schemaVersion": 1,
+  "language": "vi",
+  "standardId": "custom",
+  "license": "CC0-1.0",
+  "provenance": "ai-draft",
+  "reviewed": false,
+  "description": "Gói mẫu thử nhập: 3 ngụy biện và 1 đề PREP về căng tin.",
+  "files": [
+    "objectives.jsonl",
+    "items.jsonl"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "packId": "appointment-confirm",
+  "title": "Xác nhận lịch hẹn & thuyết trình nhóm (mẫu)",
+  "version": "0.1.0",
+  "schemaVersion": 1,
+  "language": "vi",
+  "standardId": "toeic",
+  "standardVersion": "format-2021",
+  "license": "CC0-1.0",
+  "provenance": "ai-draft",
+  "reviewed": false,
+  "description": "Gói mẫu để thử nhập: hội thoại xác nhận lịch hẹn (EN/ZH), tình huống thuyết trình nhóm (VI).",
+  "files": [
+    "objectives.jsonl",
+    "items.jsonl",
+    "sources.jsonl"
+  ]
+}

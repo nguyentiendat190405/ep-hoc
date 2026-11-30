@@ -1,0 +1,17 @@
+{"id":"OBJ-V-CORE","skill":"vocab","standard":"toeic","desc":"Nhớ nghĩa và dùng được từ vựng văn phòng TOEIC cốt lõi trong câu của chính mình.","assess":"Gõ lại đúng từ từ nghĩa tiếng Việt; tự đặt câu chứa từ."}
+{"id":"OBJ-C-CONVO","skill":"speaking","standard":"toeic","desc":"Dùng các câu giao tiếp thường gặp để mở, giữ và kết thúc một cuộc trò chuyện tiếng Anh.","assess":"Nhớ lại câu tiếng Anh từ nghĩa tiếng Việt."}
+{"id":"OBJ-ZH-HSK1","skill":"chinese","standard":"toeic","desc":"Nhận mặt chữ, pinyin và nghĩa của các từ HSK1 nền tảng.","assess":"Nhớ nghĩa từ mặt chữ."}
+{"id":"OBJ-ZH-TONE","skill":"chinese","standard":"toeic","desc":"Phân biệt 4 thanh và thanh nhẹ của tiếng Trung.","assess":"Chọn đúng thanh cho từng chữ."}
+{"id":"OBJ-R-P5","skill":"reading","standard":"toeic","desc":"Chọn đúng từ hoặc cấu trúc ngữ pháp để hoàn thành câu (TOEIC Part 5).","assess":"Trả lời đúng câu chưa từng gặp, không xem giải thích."}
+{"id":"OBJ-L-P2","skill":"listening","standard":"toeic","desc":"Nghe câu hỏi và chọn câu đáp phù hợp, tránh bẫy lặp âm (TOEIC Part 2).","assess":"Chọn đúng khi chỉ nghe, chữ ẩn."}
+{"id":"OBJ-S-RA","skill":"speaking","standard":"toeic","desc":"Đọc to đoạn văn ngắn rõ ràng, ngắt đúng chỗ, nhấn từ khóa.","assess":"Ghi âm đủ thời lượng và tự chấm theo rubric."}
+{"id":"OBJ-S-DP","skill":"speaking","standard":"toeic","desc":"Mô tả một bức ảnh bằng 5–7 câu có vị trí, hành động và suy đoán.","assess":"Ghi âm 30 giây, có ≥ 1 template, không im lặng > 3 giây."}
+{"id":"OBJ-S-QA","skill":"speaking","standard":"toeic","desc":"Trả lời nhanh 3 câu hỏi liên tiếp, câu cuối có lý do.","assess":"Mỗi câu trả lời trong thời gian quy định."}
+{"id":"OBJ-S-INFO","skill":"speaking","standard":"toeic","desc":"Trả lời câu hỏi dựa trên bảng thông tin, kể cả khi người hỏi nói sai.","assess":"Đúng thông tin trong bảng, sửa được dữ kiện sai."}
+{"id":"OBJ-S-OP","skill":"speaking","standard":"toeic","desc":"Nêu ý kiến trong 60 giây theo cấu trúc quan điểm, lý do, ví dụ, kết.","assess":"Ghi âm ≥ 80% thời lượng, có lý do và ví dụ."}
+{"id":"OBJ-W-WP","skill":"writing","standard":"toeic","desc":"Viết 1 câu đúng ngữ pháp mô tả ảnh, dùng đủ 2 từ cho sẵn.","assess":"Đủ 2 từ, đúng 1 câu, ≥ 6 từ."}
+{"id":"OBJ-W-EMAIL","skill":"writing","standard":"toeic","desc":"Viết email trả lời đầy đủ mọi yêu cầu của đề và nêu rõ bước tiếp theo.","assess":"Trong 10 phút, đáp ứng mọi yêu cầu của đề."}
+{"id":"OBJ-W-ESSAY","skill":"writing","standard":"toeic","desc":"Viết bài nêu ý kiến ≥ 300 từ có mở bài, 2 lý do kèm ví dụ, phản biện và kết.","assess":"Trong 30 phút, đủ cấu trúc."}
+{"id":"OBJ-EQ-OPEN","skill":"eq","standard":"toeic","desc":"Giữ cuộc trò chuyện không cụt: công nhận cảm xúc, hỏi mở, đề nghị cụ thể.","assess":"Chọn hoặc viết phản hồi đạt điểm tối đa ở ít nhất 2 tình huống mới."}
+{"id":"OBJ-CT-FALLACY","skill":"critical","standard":"toeic","desc":"Nhận diện các ngụy biện phổ biến trong một đoạn lập luận ngắn.","assess":"Gọi đúng tên ngụy biện và viết 1 câu phản bác."}
+{"id":"OBJ-CT-PREP","skill":"critical","standard":"toeic","desc":"Trả lời câu hỏi mở theo cấu trúc quan điểm, lý do, ví dụ, kết.","assess":"Đủ 4 phần với số từ tối thiểu."}

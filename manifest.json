@@ -1,0 +1,56 @@
+{
+  "manifest_version": 3,
+  "name": "Ép Học – TOEIC Sprint 14",
+  "version": "0.6.0",
+  "description": "Học 20 phút mới được lướt. Từ vựng, speaking, writing, EQ, phản biện và tiếng Trung.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Ép Học"
+  },
+  "background": {
+    "service_worker": "sw.js",
+    "type": "module"
+  },
+  "options_ui": {
+    "page": "app.html#/settings",
+    "open_in_tab": true
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "alarms",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "*://*.facebook.com/*",
+    "*://*.messenger.com/*",
+    "*://*.youtube.com/*",
+    "*://*.tiktok.com/*",
+    "*://*.instagram.com/*",
+    "*://*.x.com/*",
+    "*://*.twitter.com/*",
+    "*://*.reddit.com/*",
+    "*://*.threads.net/*",
+    "*://*.threads.com/*",
+    "*://*.douyin.com/*",
+    "*://*.youtu.be/*"
+  ],
+  "optional_host_permissions": [
+    "*://*/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "blocked.html"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}

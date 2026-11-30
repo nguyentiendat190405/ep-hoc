@@ -1,0 +1,67 @@
+{
+  "id": "ielts",
+  "title": "IELTS Academic và General Training",
+  "schemaVersion": "1.0.0",
+  "version": "3.0.0",
+  "standardId": "ielts",
+  "standardVersion": "academic-general-training",
+  "coverage": "Bài học mở đầu cho cả hai hình thức và bốn kỹ năng; kết quả phản hồi theo tiêu chí. Có thêm tuyến nâng cao, tham chiếu chuẩn và bài kiểm tra theo kỹ năng. Xem advancedPath. V3 bổ sung chặng nhập môn và lộ trình giáo trình kế tiếp.",
+  "languageOfInstruction": "vi",
+  "examScoreConversion": null,
+  "files": {
+    "objectives": "objectives.jsonl",
+    "lessons": "lessons.jsonl",
+    "items": "items.jsonl",
+    "rubrics": "rubrics.jsonl",
+    "assessments": "assessments.jsonl",
+    "sources": "sources.jsonl"
+  },
+  "counts": {
+    "objectives": 24,
+    "lessons": 24,
+    "items": 48,
+    "rubrics": 13,
+    "assessments": 11,
+    "sources": 20
+  },
+  "advancedPath": {
+    "target": {
+      "type": "overall_band",
+      "minimum": 8,
+      "max": 9,
+      "componentMinimum": null,
+      "tracks": [
+        "academic",
+        "general_training"
+      ]
+    },
+    "evidenceTrack": [
+      "complete_track_specific_form",
+      "independent_speaking_and_writing_ratings",
+      "record_component_bands"
+    ],
+    "assessmentIds": [
+      "ielts.advanced-academic-writing.assessment",
+      "ielts.advanced-general_training-writing.assessment",
+      "ielts.advanced-shared-writing.assessment",
+      "ielts.advanced-speaking.assessment",
+      "ielts.advanced-listening.assessment",
+      "ielts.advanced-academic.assessment",
+      "ielts.advanced-general_training.assessment"
+    ],
+    "coverage": "partial",
+    "localCertification": false,
+    "practiceEvidencePolicy": {
+      "requireUnseenCheck": true,
+      "trackTimeOnTask": true,
+      "retainComponentResults": true,
+      "allowScaledScoreFromThisPack": false
+    }
+  },
+  "curriculum": {
+    "path": "curriculum.jsonl",
+    "count": 4,
+    "startStageId": "ielts.course-ielts-foundation",
+    "usesExternalSources": true
+  }
+}
